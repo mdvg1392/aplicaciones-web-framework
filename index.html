@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplicaciones Web</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+     <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"><i class="fa-solid fa-globe"></i> Aplicaciones Web</a> 
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+         <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+              <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+              <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+              <li class="nav-item"><a class="nav-link" href="tablacomparativa.html">Tabla Comparativa</a></li>
+            </ul>
+        </div>
+     </div>   
+    <button id="toggleTheme" class="btn btn-outline-light ms-3">Ver Modo Oscuro</button>
+  </nav>
+  <header class="bg-light text-center py-4">
+    <img src="img/logo.png" alt="logo sobre estructura html" class="img-fluid mb-3" style="max-height: 5rem;">
+    <h1 class="fw-bold">Aplicaciones Web</h1>
+  </header>
+  <main class="container my-4">
+    <div class="row"> 
+    <article class="col-md-8">
+      <h2 class="mb-4">¿Qué son los lenguajes del desarrollo web?</h2>
+      <p>
+        Los lenguajes del desarrollo web son las herramientas fundamentales para construir cualquier sitio o aplicación en Internet.
+        Entre ellos destacan HTML, CSS y Javascript, que trabajan juntos para definir la estructura, el diseño y la interactividad de los sitios web.
+      </p>
+      <p>
+        Este sitio te permitirá conocer de forma clara y sencilla el rol de cada uno, sus ventajas y sus aplicaciones en el mundo real.
+      </p>
+      <h2 class="mb-4">¿Por qué aprender desarrollo web hoy?</h2>
+      <p>
+        Aprender desarrollo web se ha convertido en una de las habilidades más valiosas y versátiles de la actualidad,
+        la web está presente en casi todos los aspectos de nuestra vida: educación, comunicación, entretenimiento, comercio y trabajo.
+        Por eso es muy importante dominar los lenguajes fundamentales del desarrollo web.
+      </p>
+    </article>
+
+    <aside class="col-md-4">
+        <div class="card">
+         <div class="card-header bg-primary text-white">
+          ¿Sabías Qué?
+        </div>
+        <div class="card-body">  
+          <ul>
+           <li>HTML fue creado en 1991 por Tim Berners-Lee.</li>
+           <li>CSS apareció en 1996 para separar contenido y diseño.</li>
+           <li>JavaScript nació en solo 10 días en 1995.</li>
+           <li>Los tres lenguajes trabajan juntos en cualquier sitio moderno.</li>
+          </ul>
+          <img src="img/logosappweb.png" alt="logos de los tres lenguajes web (HTML, CSS, JavaScript)" class="img-fluid mt-3 w-100"> 
+        </div>
+        </div>
+    </aside>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    <p>Milton Villacrés 2026</p>
+    <p>Este sitio fue creado con fines educativos.</p>
+  </footer>
+  
+  <script src="js/bootstrap.bundle.min.js"></script>
+   <script>
+    const btnToggle = document.getElementById('toggleTheme');
+    const body = document.body;
+     btnToggle.addEventListener('click', () => {
+        if (body.classList.contains('bg-dark')){
+            body.classList.remove('bg-dark', 'text-white');
+            body.classList.add('bg-light', 'text-dark');
+            btnToggle.textContent= 'Ver Modo Oscuro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+          } else {
+            body.classList.remove('bg-light', 'text-dark');
+            body.classList.add('bg-dark', 'text-white');
+            btnToggle.textContent= 'Ver Modo Claro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+        }
+        });
+   </script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+     <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"><i class="fa-solid fa-globe"></i> Aplicaciones Web</a> 
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+         <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+              <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+              <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+              <li class="nav-item"><a class="nav-link" href="tablacomparativa.html">Tabla Comparativa</a></li>
+            </ul>
+        </div>
+     </div>   
+    <button id="toggleTheme" class="btn btn-outline-light ms-3">Ver Modo Oscuro</button>
+  </nav>
+
+  <header class="bg-light text-center py-4">
+    <img src="img/javascript.png" alt="imagen referente a javascript" class="img-fluid mb-3" style="max-height: 5rem;">
+    <h1 class="fw-bold"><i class="fa-brands fa-js"></i> Lenguaje JavaScript</h1>
+  </header>
+
+  <main class="container my-4">
+    <div class="row">
+    <article class="col-md-8">
+      <h2 class="mb-4">¿Qué es JavaScript?</h2>
+      <p>
+        JavaScript es un lenguaje de programación que permite agregar interactividad a las páginas web. Gracias a él, los sitios
+        pueden reaccionar a las acciones del usuario, validar formularios, mostrar animaciones, actualizar contenido sin recargar
+        la página y mucho más.
+      </p>
+      <p>
+        Es uno de los lenguajes más importantes del desarrollo web moderno y junto con HTML y CSS forman la base del desarrollo
+        frontend.
+      </p>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">Ventajas de JavaScript</h2>
+        <ul class="list-group">
+          <li class="list-group-item">Permite crear páginas interactivas y dinámicas.</li>
+          <li class="list-group-item">Se ejecuta directamente en el navegador.</li>
+          <li class="list-group-item">Cuenta con miles de librerías y frameworks.</li>
+          <li class="list-group-item">Es compatible con todos los navegadores modernos.</li>
+          <li class="list-group-item">Es de los lenguajes más usados en el mundo.</li>
+        </ul>
+      </section>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">¿Para qué se utiliza JavaScript?</h2>
+        <p class="fw-semibold">JavaScript se utiliza para:</p>
+        <ul class="list-group">
+          <li class="list-group-item">Crear menús interactivos y visuales.</li>
+          <li class="list-group-item">Validar formularios antes de enviarlos.</li>
+          <li class="list-group-item">Actualizar contenido sin recargar la página (AJAX).</li>
+          <li class="list-group-item">Construir aplicaciones web completas.</li>
+          <li class="list-group-item">Desarrollar videojuegos y animaciones.</li>
+        </ul>
+      </section>
+
+      <section class="mb-4 text-center">
+        <h2 class="fw-bold mb-3">Ejemplo básico de JavaScript</h2>
+        <img src="img/ejemplojavascript.png" alt="ejemplo de código en JavaScript" class="img-fluid rounded shadow mb-3" style ="max-width: 36rem;">
+      </section>
+    </article>
+
+    <aside class="col-md-4">
+      <div class="card">
+        <div class="card-header bg-primary text-white">
+        Dato curioso
+        </div>
+        <div class="card-body">
+      <p>
+        JavaScript fue creado en solo 10 días por Brendan Eich en 1995.
+        Hoy en día es de los lenguajes más utilizados en el mundo.
+      </p>
+        </div>
+      </div>
+    </aside>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    <p>Milton Villacrés 2025</p>
+    <p>Este sitio fue creado con fines educativos.</p>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+   <script>
+    const btnToggle = document.getElementById('toggleTheme');
+    const body = document.body;
+     btnToggle.addEventListener('click', () => {
+        if (body.classList.contains('bg-dark')){
+            body.classList.remove('bg-dark', 'text-white');
+            body.classList.add('bg-light', 'text-dark');
+            btnToggle.textContent= 'Ver Modo Oscuro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+          } else {
+            body.classList.remove('bg-light', 'text-dark');
+            body.classList.add('bg-dark', 'text-white');
+            btnToggle.textContent= 'Ver Modo Claro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+        }
+        });
+   </script>
+</body>
+</html>

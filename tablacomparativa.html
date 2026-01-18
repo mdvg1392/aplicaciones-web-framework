@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabla Comparativa</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+     <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"><i class="fa-solid fa-globe"></i> Aplicaciones Web</a> 
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+         <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+              <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+              <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+              <li class="nav-item"><a class="nav-link" href="tablacomparativa.html">Tabla Comparativa</a></li>
+            </ul>
+        </div>
+     </div>   
+    <button id="toggleTheme" class="btn btn-outline-light ms-3">Ver Modo Oscuro</button>
+  </nav>
+
+  <header class="bg-light text-center py-4">
+    <img src="img/logosappweb.png" alt="imagen referente a aplicaciones web" class="img-fluid mb-3" style="max-height: 5rem;">
+    <h1>Tabla Comparativa de HTML, CSS y JavaScript</h1>
+  </header>
+
+  <main class="container my-4">
+     <div class="row">
+    <article class="col-md-8">
+      <h2 class="mb-4">Comparación de los lenguajes de desarrollo web</h2>
+      <p>
+        A continuación se presenta una tabla comparativa que resume las funciones principales, características y usos de HTML,
+        CSS y JavaScript. Esta tabla le ayudará a entender cómo se complementan entre sí para construir sitios web completos.
+      </p>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">Tabla Comparativa</h2>
+        <table class="table table-striped table-bordered table-hover">
+          <thead class="table-dark">
+            <tr>
+              <th>Lenguaje</th>
+              <th>Función Principal</th>
+              <th>¿Qué Controla?</th>
+              <th>Ejemplos de Uso</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>HTML</strong></td>
+              <td>Estructura</td>
+              <td>Contenido y organización</td>
+              <td>Títulos, párrafos, imágenes, enlaces, formularios.</td>
+            </tr>
+            <tr>
+              <td><strong>CSS</strong></td>
+              <td>Diseño</td>
+              <td>Apariencia visual</td>
+              <td>Colores, tipografías, márgenes, fondos, diseño responsivo.</td>
+            </tr>
+            <tr>
+              <td><strong>JavaScript</strong></td>
+              <td>Interactividad</td>
+              <td>Comportamiento dinámico</td>
+              <td>Validación, animaciones, menús interactivos, actualizaciones sin recargar.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">Tu opinión es importante</h2>
+        <p>
+          Después de analizar las características y funciones de HTML, CSS y JavaScript, nos gustaría conocer tu opinión
+          sobre cuál de estos lenguajes consideras más interesante.
+          Completa el siguiente formulario para compartir tu preferencia.
+        </p>
+        <form class="p-3 border rounded bg-light">
+          <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+          <label for="lenguaje" class="form-label">Lenguaje Favorito:</label>
+          <select id="lenguaje" name="lenguaje" class="form-select">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+          </select>
+          </div>
+
+          <div class="mb-3">
+          <label for="comentario" class="form-label">¿Por qué te gusta ese lenguaje?</label>
+          <textarea id="comentario" name="comentario" rows="4" class="form-control"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </section>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">Referencias Bibliográficas</h2>
+        <ol class="list-group list-group-numbered">
+          <li class="list-group-item">MDN Web Docs. (s.f.). <i>Documentación oficial de HTML, CSS y JavaScript</i>. Recuperado de <a href="https://developer.mozilla.org/" target="_blank">https://developer.mozilla.org/</a></li>
+          <li class="list-group-item">W3Schools. (s.f.). <i>Tutoriales de HTML, CSS y JavaScript</i>. Recuperado de <a href="https://www.w3schools.com/" target="_blank">https://www.w3schools.com/</a></li>
+          <li class="list-group-item">Domínguez Mínguez, T. (2023). <i>HTML y CSS como nunca antes se lo habían contado</i>. Marcombo.</li>
+          <li class="list-group-item">Torres Guarnizo, D. A. (2020). <i>Tecnologías Web: Guía didáctica</i>; Ediloja Cía. Ltda.</li>
+        </ol>
+      </section>
+    </article>
+     </div>
+  </main>
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    <p>Milton Villacrés 2025</p>
+    <p>Este sitio fue creado con fines educativos.</p>
+  </footer>
+  
+  <script src="js/bootstrap.bundle.min.js"></script>
+   <script>
+    const btnToggle = document.getElementById('toggleTheme');
+    const body = document.body;
+     btnToggle.addEventListener('click', () => {
+        if (body.classList.contains('bg-dark')){
+            body.classList.remove('bg-dark', 'text-white');
+            body.classList.add('bg-light', 'text-dark');
+            btnToggle.textContent= 'Ver Modo Oscuro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+          } else {
+            body.classList.remove('bg-light', 'text-dark');
+            body.classList.add('bg-dark', 'text-white');
+            btnToggle.textContent= 'Ver Modo Claro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+        }
+        });
+   </script>
+</body>
+</html>

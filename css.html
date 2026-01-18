@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+     <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"><i class="fa-solid fa-globe"></i> Aplicaciones Web</a> 
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+         <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+              <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+              <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+              <li class="nav-item"><a class="nav-link" href="tablacomparativa.html">Tabla Comparativa</a></li>
+            </ul>
+        </div>
+     </div>   
+    <button id="toggleTheme" class="btn btn-outline-light ms-3">Ver Modo Oscuro</button>
+  </nav>
+
+  <header class="bg-light text-center py-4">
+    <img src="img/css.png" alt="imagen referente a css" class="img-fluid mb-3" style="max-height: 5rem;">
+    <h1 class="fw-bold"><i class="fa-brands fa-css3-alt"></i> Lenguaje CSS</h1>
+  </header>
+
+  <main class="container my-4">
+    <div class="row">
+    <article class="col-md-8">
+      <h2 class="mb-4">¿Qué es CSS?</h2>
+      <p>
+        CSS (Cascading Style Sheets) es el lenguaje utilizado para definir la apariencia y el diseño de una página web.
+        Permite controlar colores, tipografías, tamaños, márgenes, posiciones, fondos y prácticamente cualquier aspecto visual del sitio.
+      </p>
+      <p>
+        Mientras que HTML define la estructura, CSS se encarga de transformar esa estructura en una interfaz atractiva, moderna y fácil
+        de usar.
+      </p>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">Ventajas de CSS</h2>
+        <ul class="list-group">
+          <li class="list-group-item">Separa el contenido (HTML) del diseño.</li>
+          <li class="list-group-item">Facilita la creación de diseños responsivos.</li>
+          <li class="list-group-item">Permite reutilizar estilos en múltiples páginas.</li>
+          <li class="list-group-item">Reduce el código repetido y mejora la organización.</li>
+          <li class="list-group-item">Ofrece gran control visual mediante selectores y propiedades.</li>
+        </ul>
+      </section>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">¿Para qué se utiliza CSS?</h2>
+        <p class="fw-semibold">CSS se utiliza para:</p>
+        <ul class="list-group">
+          <li class="list-group-item">Aplicar colores, fondos y tipografías.</li>
+          <li class="list-group-item">Agregar animaciones y transiciones.</li>
+          <li class="list-group-item">Crear diseños de columnas y cuadrículas.</li>
+          <li class="list-group-item">Hacer una página responsiva para móviles.</li>
+          <li class="list-group-item">Personalizar botones, menús y formularios.</li>
+        </ul>
+      </section>
+
+      <section class="mb-4 text-center">
+        <h2 class="fw-bold mb-3">Ejemplo básico de CSS</h2>
+        <img src="img/ejemplocss.png" alt="ejemplo de lenguaje CSS" class="img-fluid rounded shadow mb-3" style ="max-width: 36rem;">
+      </section>
+    </article>
+
+    <aside class="col-md-4">
+      <div class="card">
+        <div class="card-header bg-primary text-white">
+        Dato curioso
+        </div>
+        <div class="card-body">
+      <p>
+        CSS fue creado en 1996, pero su verdadero impulso llegó con CSS3, que introdujo animaciones, sombras, gradientes y
+        diseños avanzados como Flexbox y Grid.
+      </p>
+        </div>
+      </div>
+    </aside>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    <p>Milton Villacrés 2025</p>
+    <p>Este sitio fue creado con fines educativos.</p>
+  </footer>
+  
+  <script src="js/bootstrap.bundle.min.js"></script>
+   <script>
+    const btnToggle = document.getElementById('toggleTheme');
+    const body = document.body;
+     btnToggle.addEventListener('click', () => {
+        if (body.classList.contains('bg-dark')){
+            body.classList.remove('bg-dark', 'text-white');
+            body.classList.add('bg-light', 'text-dark');
+            btnToggle.textContent= 'Ver Modo Oscuro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+          } else {
+            body.classList.remove('bg-light', 'text-dark');
+            body.classList.add('bg-dark', 'text-white');
+            btnToggle.textContent= 'Ver Modo Claro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+        }
+        });
+   </script>
+</body>
+</html>

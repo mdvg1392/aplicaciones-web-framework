@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+     <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"><i class="fa-solid fa-globe"></i> Aplicaciones Web</a> 
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+         <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+              <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+              <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+              <li class="nav-item"><a class="nav-link" href="tablacomparativa.html">Tabla Comparativa</a></li>
+            </ul>
+        </div>
+     </div>   
+    <button id="toggleTheme" class="btn btn-outline-light ms-3">Ver Modo Oscuro</button>
+  </nav>
+
+  <header class="bg-light text-center py-4"> 
+    <img src="img/html.png" alt="imagen referente a html" class="img-fluid mb-3" style="max-height: 5rem;">
+    <h1 class="fw-bold"><i class="fa-brands fa-html5"></i> Lenguaje HTML</h1>
+  </header>
+
+  <main class="container my-4">
+    <div class="row">
+    <article class="col-md-8">
+      <h2 class="mb-4">¿Qué es HTML?</h2>
+      <p>
+        HTML (HyperText Markup Language) es el lenguaje estándar utilizado para crear la estructura de las páginas web.
+        Permite organizar el contenido mediante etiquetas que definen títulos, párrafos, imágenes, enlaces, tablas y mucho más.
+      </p>
+      <p>
+        Es el primer lenguaje que debe aprender cualquier desarrollador web, ya que sirve como base para integrar estilos con CSS
+        y funcionalidades con JavaScript.
+      </p>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">Ventajas de HTML</h2>
+        <ul class="list-group">
+          <li class="list-group-item">Es fácil de aprender y utilizar.</li>
+          <li class="list-group-item">Compatible con todos los navegadores.</li>
+          <li class="list-group-item">Es el estándar oficial de la web.</li>
+          <li class="list-group-item">Permite crear estructuras semánticas claras.</li>
+          <li class="list-group-item">Se integra perfectamente con CSS y JavaScript.</li>
+        </ul>
+      </section>
+
+      <section class="mb-4">
+        <h2 class="fw-bold mb-3">Aplicaciones de HTML</h2>
+        <p class="fw-semibold">HTML se utiliza para:</p>
+        <ul class="list-group">
+          <li class="list-group-item">Crear la estructura de sitios web.</li>
+          <li class="list-group-item">Insertar imágenes, videos y audio.</li>
+          <li class="list-group-item">Construir formularios interactivos.</li>
+          <li class="list-group-item">Organizar contenidos mediante tablas y listas.</li>
+          <li class="list-group-item">Definir secciones como encabezados, pies de página y navegación.</li>
+        </ul>
+      </section>
+
+      <section class="mb-4 text-center">
+        <h2 class="fw-bold mb-3">Ejemplo básico de HTML</h2>
+        <img src="img/ejemplohtml.png" alt="ejemplo de lenguaje en html" class="img-fluid rounded shadow mb-3" style ="max-width: 36rem;">
+      </section>
+    </article>
+
+    <aside class="col-md-4">
+      <div class="card">
+        <div class="card-header bg-primary text-white">
+        Dato curioso
+        </div>
+        <div class="card-body">
+      <p>
+        HTML fue creado por Tim Berners-Lee en 1991 y ha evolucionado hasta HTML5,
+        que introdujo etiquetas semánticas modernas como:
+      </p>
+      <ul>
+        <li>&lt;header&gt;</li>
+        <li>&lt;nav&gt;</li>
+        <li>&lt;section&gt;</li>
+        <li>&lt;article&gt;</li>
+        <li>&lt;footer&gt;</li>
+      </ul>
+        </div>
+      </div>
+    </aside>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    <p>Milton Villacrés 2025</p>
+    <p>Este sitio fue creado con fines educativos.</p>
+  </footer>
+  
+  <script src="js/bootstrap.bundle.min.js"></script>
+   <script>
+    const btnToggle = document.getElementById('toggleTheme');
+    const body = document.body;
+     btnToggle.addEventListener('click', () => {
+        if (body.classList.contains('bg-dark')){
+            body.classList.remove('bg-dark', 'text-white');
+            body.classList.add('bg-light', 'text-dark');
+            btnToggle.textContent= 'Ver Modo Oscuro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+          } else {
+            body.classList.remove('bg-light', 'text-dark');
+            body.classList.add('bg-dark', 'text-white');
+            btnToggle.textContent= 'Ver Modo Claro';
+            btnToggle.className = 'btn btn-outline.light ms3 text-white';
+        }
+        });
+   </script>
+</body>
+</html>
